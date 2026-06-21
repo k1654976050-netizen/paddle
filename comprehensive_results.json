@@ -1,0 +1,308 @@
+{
+  "evaluation_time": "2026-06-17 10:23:52",
+  "dataset": "THUCNews_split_2000",
+  "test_samples": 8400,
+  "num_classes": 14,
+  "class_names": [
+    "体育",
+    "娱乐",
+    "家居",
+    "彩票",
+    "房产",
+    "教育",
+    "时尚",
+    "时政",
+    "星座",
+    "游戏",
+    "社会",
+    "科技",
+    "股票",
+    "财经"
+  ],
+  "training_epochs": 2,
+  "best_epoch": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8287,
+      "train_acc": 0.7401,
+      "test_loss": 0.4509,
+      "test_acc": 0.8706
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3496,
+      "train_acc": 0.8963,
+      "test_loss": 0.3813,
+      "test_acc": 0.8875
+    }
+  ],
+  "overall": {
+    "accuracy": 0.8875,
+    "loss": 0.3813
+  },
+  "metrics": {
+    "macro": {
+      "precision": 0.8918,
+      "recall": 0.8875,
+      "f1": 0.8873
+    },
+    "micro": {
+      "precision": 0.9998,
+      "recall": 0.9998,
+      "f1": 0.9998
+    },
+    "weighted": {
+      "precision": 0.8918,
+      "recall": 0.8875,
+      "f1": 0.8873
+    }
+  },
+  "per_class": {
+    "体育": {
+      "accuracy": 0.9911,
+      "precision": 0.907,
+      "recall": 0.975,
+      "f1": 0.9398,
+      "support": 600,
+      "tp": 585,
+      "fp": 60,
+      "fn": 15,
+      "tn": 7740
+    },
+    "娱乐": {
+      "accuracy": 0.9874,
+      "precision": 0.9229,
+      "recall": 0.8983,
+      "f1": 0.9105,
+      "support": 600,
+      "tp": 539,
+      "fp": 45,
+      "fn": 61,
+      "tn": 7755
+    },
+    "家居": {
+      "accuracy": 0.9799,
+      "precision": 0.8586,
+      "recall": 0.86,
+      "f1": 0.8593,
+      "support": 600,
+      "tp": 516,
+      "fp": 85,
+      "fn": 84,
+      "tn": 7715
+    },
+    "彩票": {
+      "accuracy": 0.9949,
+      "precision": 0.981,
+      "recall": 0.9467,
+      "f1": 0.9635,
+      "support": 600,
+      "tp": 568,
+      "fp": 11,
+      "fn": 32,
+      "tn": 7789
+    },
+    "房产": {
+      "accuracy": 0.9829,
+      "precision": 0.9335,
+      "recall": 0.8183,
+      "f1": 0.8721,
+      "support": 600,
+      "tp": 491,
+      "fp": 35,
+      "fn": 109,
+      "tn": 7765
+    },
+    "教育": {
+      "accuracy": 0.9852,
+      "precision": 0.8673,
+      "recall": 0.9367,
+      "f1": 0.9006,
+      "support": 600,
+      "tp": 562,
+      "fp": 86,
+      "fn": 38,
+      "tn": 7714
+    },
+    "时尚": {
+      "accuracy": 0.9907,
+      "precision": 0.9321,
+      "recall": 0.9383,
+      "f1": 0.9352,
+      "support": 600,
+      "tp": 563,
+      "fp": 41,
+      "fn": 37,
+      "tn": 7759
+    },
+    "时政": {
+      "accuracy": 0.9721,
+      "precision": 0.7473,
+      "recall": 0.9217,
+      "f1": 0.8254,
+      "support": 600,
+      "tp": 553,
+      "fp": 187,
+      "fn": 47,
+      "tn": 7613
+    },
+    "星座": {
+      "accuracy": 0.9985,
+      "precision": 0.9949,
+      "recall": 0.9833,
+      "f1": 0.9891,
+      "support": 600,
+      "tp": 590,
+      "fp": 3,
+      "fn": 10,
+      "tn": 7797
+    },
+    "游戏": {
+      "accuracy": 0.9845,
+      "precision": 0.8827,
+      "recall": 0.9033,
+      "f1": 0.8929,
+      "support": 600,
+      "tp": 542,
+      "fp": 72,
+      "fn": 58,
+      "tn": 7728
+    },
+    "社会": {
+      "accuracy": 0.977,
+      "precision": 0.8951,
+      "recall": 0.7683,
+      "f1": 0.8269,
+      "support": 600,
+      "tp": 461,
+      "fp": 54,
+      "fn": 139,
+      "tn": 7746
+    },
+    "科技": {
+      "accuracy": 0.9735,
+      "precision": 0.8179,
+      "recall": 0.8083,
+      "f1": 0.8131,
+      "support": 600,
+      "tp": 485,
+      "fp": 108,
+      "fn": 115,
+      "tn": 7692
+    },
+    "股票": {
+      "accuracy": 0.9782,
+      "precision": 0.9281,
+      "recall": 0.7533,
+      "f1": 0.8316,
+      "support": 600,
+      "tp": 452,
+      "fp": 35,
+      "fn": 148,
+      "tn": 7765
+    },
+    "财经": {
+      "accuracy": 0.9792,
+      "precision": 0.8167,
+      "recall": 0.9133,
+      "f1": 0.8623,
+      "support": 600,
+      "tp": 548,
+      "fp": 123,
+      "fn": 52,
+      "tn": 7677
+    }
+  },
+  "confused_pairs": [
+    {
+      "true": "股票",
+      "predicted": "财经",
+      "count": 75
+    },
+    {
+      "true": "社会",
+      "predicted": "时政",
+      "count": 45
+    },
+    {
+      "true": "科技",
+      "predicted": "游戏",
+      "count": 38
+    },
+    {
+      "true": "房产",
+      "predicted": "家居",
+      "count": 31
+    },
+    {
+      "true": "社会",
+      "predicted": "教育",
+      "count": 27
+    },
+    {
+      "true": "股票",
+      "predicted": "时政",
+      "count": 27
+    },
+    {
+      "true": "彩票",
+      "predicted": "体育",
+      "count": 26
+    },
+    {
+      "true": "科技",
+      "predicted": "时政",
+      "count": 25
+    },
+    {
+      "true": "游戏",
+      "predicted": "科技",
+      "count": 24
+    },
+    {
+      "true": "教育",
+      "predicted": "时政",
+      "count": 19
+    },
+    {
+      "true": "娱乐",
+      "predicted": "时政",
+      "count": 18
+    },
+    {
+      "true": "房产",
+      "predicted": "社会",
+      "count": 17
+    },
+    {
+      "true": "社会",
+      "predicted": "科技",
+      "count": 17
+    },
+    {
+      "true": "时尚",
+      "predicted": "家居",
+      "count": 16
+    },
+    {
+      "true": "股票",
+      "predicted": "科技",
+      "count": 16
+    }
+  ],
+  "config": {
+    "EMBED_DIM": 300,
+    "NUM_FILTERS": 100,
+    "KERNEL_SIZES": [
+      3,
+      4,
+      5
+    ],
+    "LSTM_HIDDEN": 128,
+    "MAX_SEQ_LEN": 128,
+    "BATCH_SIZE": 16,
+    "LEARNING_RATE": 0.001,
+    "EPOCHS": 2
+  }
+}

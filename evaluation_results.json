@@ -1,0 +1,113 @@
+{
+  "model_path": "e:\\深度学习实践课程文档\\PaddleNLP\\lstm_model.pdparams",
+  "evaluation_time": "2026-06-17 10:16:25",
+  "dataset": "THUCNews_split_2000",
+  "test_samples": 8400,
+  "num_classes": 14,
+  "class_names": [
+    "体育",
+    "娱乐",
+    "家居",
+    "彩票",
+    "房产",
+    "教育",
+    "时尚",
+    "时政",
+    "星座",
+    "游戏",
+    "社会",
+    "科技",
+    "股票",
+    "财经"
+  ],
+  "overall": {
+    "accuracy": 0.8939,
+    "loss": 0.3633,
+    "metric": "paddle.metric.Accuracy"
+  },
+  "per_class": {
+    "体育": {
+      "accuracy": 0.9667,
+      "correct": 580,
+      "total": 600
+    },
+    "娱乐": {
+      "accuracy": 0.9317,
+      "correct": 559,
+      "total": 600
+    },
+    "家居": {
+      "accuracy": 0.88,
+      "correct": 528,
+      "total": 600
+    },
+    "彩票": {
+      "accuracy": 0.975,
+      "correct": 585,
+      "total": 600
+    },
+    "房产": {
+      "accuracy": 0.82,
+      "correct": 492,
+      "total": 600
+    },
+    "教育": {
+      "accuracy": 0.9467,
+      "correct": 568,
+      "total": 600
+    },
+    "时尚": {
+      "accuracy": 0.8967,
+      "correct": 538,
+      "total": 600
+    },
+    "时政": {
+      "accuracy": 0.8933,
+      "correct": 536,
+      "total": 600
+    },
+    "星座": {
+      "accuracy": 0.975,
+      "correct": 585,
+      "total": 600
+    },
+    "游戏": {
+      "accuracy": 0.905,
+      "correct": 543,
+      "total": 600
+    },
+    "社会": {
+      "accuracy": 0.795,
+      "correct": 477,
+      "total": 600
+    },
+    "科技": {
+      "accuracy": 0.8333,
+      "correct": 500,
+      "total": 600
+    },
+    "股票": {
+      "accuracy": 0.77,
+      "correct": 462,
+      "total": 600
+    },
+    "财经": {
+      "accuracy": 0.9267,
+      "correct": 556,
+      "total": 600
+    }
+  },
+  "config": {
+    "EMBED_DIM": 300,
+    "NUM_FILTERS": 100,
+    "KERNEL_SIZES": [
+      3,
+      4,
+      5
+    ],
+    "LSTM_HIDDEN": 128,
+    "MAX_SEQ_LEN": 128,
+    "BATCH_SIZE": 16,
+    "NUM_CLASSES": 14
+  }
+}
